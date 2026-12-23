@@ -1,12 +1,10 @@
-name: Build Android APK
-on:
-workflow_dispatch:
-push:
- branches: [ main ]
+name: Build Androi appk
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
     steps:
       - uses: actions/checkout@v4
 
