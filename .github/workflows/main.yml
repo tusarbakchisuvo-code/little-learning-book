@@ -1,4 +1,4 @@
-  if     c
+  f    c
 name: Build Android APK
 on:
  workflow_dispatch:
