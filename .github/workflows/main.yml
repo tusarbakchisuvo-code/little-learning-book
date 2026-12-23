@@ -1,10 +1,15 @@
-name: Build Androi appk
+   if     c
+name: Build Android APK
 
-jobs:
 on:
   workflow_dispatch:
   push:
     branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -22,7 +27,7 @@ on:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Grant execute permission for gradlew
+      - name: Grant execute permission
         run: chmod +x gradlew
 
       - name: Build Debug APK
